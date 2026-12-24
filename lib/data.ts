@@ -26,6 +26,8 @@ export const discordUrl = "https://discord.gg/2gQGYw3qfF";
 export const profiles = [
   { name: "Modrinth", url: "https://modrinth.com/user/MoonPlayTeam" },
   { name: "CurseForge", url: "https://www.curseforge.com/members/moonplayteam/projects" },
+  { name: "YouTube", url: "https://www.youtube.com/@moonplayteam" },
+  { name: "TikTok", url: "https://www.tiktok.com/@moonplayteam" },
 ];
 
 export const catalogSources = [
@@ -80,7 +82,7 @@ export const projects: Project[] = [
     listingName: "NewCraft 2 | Minecraft is boring? Never with NewCraft!",
     category: "Modpacks",
     description:
-      "A survival modpack with quests, exploration, technology, Create and additional dimensions.",
+      "A kitchen sink modpack with quests, exploration, technology, Create and additional dimensions.",
     image:
       "https://media.forgecdn.net/avatars/thumbnails/1602/804/256/256/639035393737086930.webp",
     imageAlt: "NewCraft 2's official CurseForge project icon",

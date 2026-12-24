@@ -83,7 +83,7 @@ button { color: inherit; }
   display: block;
   width: 100%;
   height: 100%;
-  opacity: .76;
+  opacity: .92;
   pointer-events: none;
   -webkit-mask-image: radial-gradient(ellipse at center, #000 28%, rgb(0 0 0 / 85%) 64%, transparent 100%);
   mask-image: radial-gradient(ellipse at center, #000 28%, rgb(0 0 0 / 85%) 64%, transparent 100%);
@@ -142,33 +142,18 @@ button { color: inherit; }
 .hero h1 { max-width: 880px; margin: 0; font-size: clamp(3.3rem, 7.1vw, 6.6rem); font-weight: 590; letter-spacing: -.075em; line-height: .99; }
 .hero-intro { max-width: 500px; margin: 24px 0 0; color: #B5B6B6; font-size: clamp(15px, 1.45vw, 18px); line-height: 1.75; }
 .hero-actions, .project-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 29px; }
+.hero-availability { margin: 18px 0 0; color: #898C8E; font-size: 11px; line-height: 1.6; }
 .button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 0 15px; border: 1px solid #424549; border-radius: 5px; color: var(--text); font-size: 12px; font-weight: 560; transition: background .2s ease, border-color .2s ease, color .2s ease, transform .2s ease; }
 .button:hover { transform: translateY(-2px); border-color: #777B7E; background: #1A1C1F; }
 .button-primary { border-color: #D0D0CB; background: #D0D0CB; color: #101112; }
 .button-primary:hover { border-color: #E8E7E1; background: #E8E7E1; }
 .button-secondary { border-color: #35383C; background: rgb(255 255 255 / 2%); color: #E3E2DE; }
 .button-secondary:hover { background: rgb(255 255 255 / 6%); }
-.moon-passage { position: relative; isolation: isolate; height: 178svh; overflow: clip; border-bottom: 1px solid var(--line-soft); background: #0B0D0F; }
-.moon-passage > .grid-atmosphere { position: absolute; inset: 0; }
-.moon-scene { position: sticky; top: 72px; height: calc(100svh - 72px); min-height: 550px; overflow: hidden; background: radial-gradient(ellipse at 76% 51%, rgb(203 205 201 / 5%), transparent 39%); }
-.moon-scene::before { position: absolute; inset: 0; content: ""; background: linear-gradient(90deg, #0B0D0F 0%, rgb(11 13 15 / 82%) 32%, transparent 77%), linear-gradient(0deg, #0B0D0F 0%, transparent 24%, transparent 83%, rgb(11 13 15 / 30%)); pointer-events: none; }
-
-.moon-orbit { position: absolute; z-index: 1; top: 49%; left: 50%; width: clamp(245px, 38vw, 490px); aspect-ratio: 1; translate: -50% -50%; }
-.moon-halo { position: absolute; inset: -30%; border-radius: 50%; background: radial-gradient(circle, rgb(207 210 206 / 14%), rgb(176 180 179 / 5%) 40%, transparent 68%); filter: blur(7px); }
-.moon-disc { position: absolute; inset: 8%; overflow: hidden; border: 1px solid rgb(237 237 228 / 48%); border-radius: 50%; background: radial-gradient(circle at 32% 27%, rgb(255 255 245 / 34%) 0 1.2%, transparent 1.8%), radial-gradient(circle at 66% 35%, rgb(40 42 43 / 17%) 0 3%, transparent 3.5%), radial-gradient(circle at 36% 66%, rgb(35 37 38 / 15%) 0 5%, transparent 5.5%), radial-gradient(circle at 74% 72%, rgb(255 255 245 / 18%) 0 2%, transparent 2.5%), radial-gradient(circle at 50% 45%, #D0D0C8 0%, #A4A6A3 49%, #666B6D 76%, #292D30 100%); box-shadow: inset -36px -18px 58px rgb(0 0 0 / 54%), inset 15px 10px 38px rgb(255 255 255 / 18%), 0 0 67px rgb(204 208 207 / 17%); }
-.moon-shadow { position: absolute; inset: -4%; border-radius: 50%; background: linear-gradient(102deg, transparent 37%, rgb(7 9 11 / 12%) 43%, rgb(7 9 11 / 80%) 78%, #08090A 100%); }
-.moon-crater { position: absolute; display: block; border: 1px solid rgb(27 29 30 / 12%); border-radius: 50%; background: radial-gradient(circle at 34% 30%, rgb(238 238 229 / 24%), rgb(52 55 56 / 11%) 45%, transparent 68%); box-shadow: inset -3px -4px 7px rgb(8 9 10 / 15%); }
-.moon-crater-one { top: 27%; left: 23%; width: 17%; aspect-ratio: 1; }
-.moon-crater-two { top: 55%; left: 59%; width: 12%; aspect-ratio: 1; }
-.moon-crater-three { top: 71%; left: 35%; width: 8%; aspect-ratio: 1; }
-.moon-scene-caption { position: absolute; z-index: 4; right: max(24px, calc((100vw - var(--wrap)) / 2)); bottom: 32px; left: max(24px, calc((100vw - var(--wrap)) / 2)); display: flex; justify-content: space-between; color: #85898B; font-size: 9px; letter-spacing: .13em; text-transform: uppercase; }
-.moon-progress { position: absolute; z-index: 4; right: 0; bottom: 0; left: 0; height: 1px; background: #D0D0C9; transform-origin: left; }
-
 .portfolio-section { isolation: isolate; overflow: hidden; border-bottom: 1px solid var(--line-soft); }
 .portfolio-section > .grid-atmosphere { inset: 0; }
 .section-content { position: relative; z-index: 1; }
 .section-heading { max-width: 660px; margin-bottom: 40px; }
-.section-heading h2, .about-copy h2, .community-inner h2 { margin: 0; font-size: clamp(2.15rem, 4vw, 3.7rem); font-weight: 560; letter-spacing: -.062em; line-height: 1.08; }
+.section-heading h2, .community-inner h2 { margin: 0; font-size: clamp(2.15rem, 4vw, 3.7rem); font-weight: 560; letter-spacing: -.062em; line-height: 1.08; }
 .section-heading > p:last-child { max-width: 520px; margin: 15px 0 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
 .section-footer-link { display: flex; justify-content: flex-end; padding-top: 22px; }
 
@@ -198,8 +183,7 @@ button { color: inherit; }
 .project-card h3 a { transition: color .18s ease; }
 .project-card h3 a:hover { color: #D9D8D2; }
 .project-card-description { min-height: 3.3em; margin: 0; color: #A7A9AA; font-size: 11px; line-height: 1.65; }
-.project-card-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 9px; padding-top: 10px; border-top: 1px solid #26282B; }
-.project-card-version { color: #AEB0AD; font-size: 9px; white-space: nowrap; }
+.project-card-footer { display: flex; align-items: center; justify-content: flex-start; flex-wrap: wrap; gap: 9px; padding-top: 10px; border-top: 1px solid #26282B; }
 .project-platforms { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; padding: 0; border: 0; }
 .project-platforms a { display: inline-flex; align-items: center; gap: 4px; color: #C5C6C3; font-size: 10px; transition: color .18s; }
 .project-platforms a:hover { color: var(--accent-bright); }
@@ -218,9 +202,6 @@ button { color: inherit; }
 .directory-empty { padding: 28px 0; color: var(--muted); font-size: 13px; }
 .directory-note { margin: 24px 0 0; color: #83878A; font-size: 11px; line-height: 1.6; }
 
-.about-band { display: block; }
-.about-copy { max-width: 620px; }
-.about-copy > p:not(.eyebrow) { margin: 19px 0 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
 .text-link { width: fit-content; display: inline-flex; align-items: center; gap: 9px; margin-top: 21px; color: #D7D6D1; font-size: 12px; }
 .text-link svg { color: #BABBB7; transition: transform .2s; }
 .text-link:hover svg { transform: translateX(3px); }
@@ -243,11 +224,11 @@ button { color: inherit; }
 .page-intro { max-width: 790px; margin-bottom: 42px; }
 .page-intro h1 { margin: 0; font-size: clamp(3rem, 6vw, 5.3rem); font-weight: 570; letter-spacing: -.07em; line-height: 1.01; }
 .page-intro > p:last-child { max-width: 650px; margin: 18px 0 0; color: var(--muted); font-size: 14px; line-height: 1.75; }
-.about-intro { max-width: 850px; margin-bottom: 62px; }
-.about-intro > p:last-child { max-width: 660px; font-size: 16px; }
-.about-details, .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.about-details .detail-panel { min-height: 290px; padding: 29px; }
-.about-details .detail-panel h2 { max-width: 440px; font-size: 25px; line-height: 1.25; }
+.about-history { max-width: 790px; }
+.about-history p { margin: 0; color: #B5B6B6; font-size: clamp(14px, 1.35vw, 16px); line-height: 1.85; }
+.about-history p + p { margin-top: 21px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 
 .back-link { width: fit-content; display: inline-flex; align-items: center; gap: 8px; margin-bottom: 33px; color: #A5A7A8; font-size: 11px; transition: color .2s; }
 .back-link:hover { color: var(--text); }
@@ -315,7 +296,7 @@ body:has(.docs-root) .site-footer { display: none; }
   .hero-intro { font-size: 14px; }
   .section { padding-block: 74px; }
   .section-heading { margin-bottom: 27px; }
-  .section-heading h2, .about-copy h2, .community-inner h2 { font-size: 2.25rem; }
+  .section-heading h2, .community-inner h2 { font-size: 2.25rem; }
   .project-grid { grid-template-columns: 1fr; gap: 10px; }
   .community-inner { min-height: 0; align-items: flex-start; flex-direction: column; gap: 23px; padding-block: 48px; }
   .footer-main { grid-template-columns: 1fr 1fr; gap: 31px 20px; padding-block: 39px; }
@@ -325,26 +306,18 @@ body:has(.docs-root) .site-footer { display: none; }
   .page-intro { margin-bottom: 32px; }
   .page-intro h1 { font-size: clamp(2.8rem, 12.5vw, 4.3rem); }
   .page-intro > p:last-child { font-size: 13px; }
-  .about-intro { margin-bottom: 38px; }
-  .about-intro > p:last-child { font-size: 14px; }
-  .about-details, .contact-grid { grid-template-columns: 1fr; gap: 11px; }
-  .about-details .detail-panel, .contact-card { min-height: 0; padding: 22px; }
-  .about-details .detail-panel h2, .contact-card h2 { font-size: 23px; }
+  .about-history p + p { margin-top: 16px; }
+  .contact-grid { grid-template-columns: 1fr; gap: 11px; }
+  .contact-card { min-height: 0; padding: 22px; }
+  .contact-card h2 { font-size: 23px; }
   .project-detail-hero { padding-top: 46px; }
   .project-detail-copy h1 { font-size: clamp(3rem, 12.4vw, 4.5rem); }
   .project-detail-description { font-size: 14px; }
   .detail-panel { min-height: 0; padding: 21px; }
   .project-metadata { gap: 10px 16px; margin-top: 18px; }
-  .moon-passage { height: 160svh; }
-  .moon-scene { top: 66px; height: calc(100svh - 66px); min-height: 500px; }
-  .moon-orbit { top: 62%; width: clamp(230px, 68vw, 350px); }
-  .moon-scene-caption { right: 20px; bottom: 25px; left: 20px; font-size: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
-  .moon-passage { height: auto; min-height: 0; }
-  .moon-scene { position: relative; top: auto; height: min(78svh, 700px); min-height: 500px; }
-  .moon-orbit { left: auto; right: 12%; top: 55%; width: clamp(220px, 34vw, 390px); translate: 0 -50%; }
 }

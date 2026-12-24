@@ -74,8 +74,6 @@ export function Hero({ children }: { children: React.ReactNode }) {
 }
 
 function ProjectCard({ project }: { project: Project }) {
-  const latestVersion = project.minecraftVersions[project.minecraftVersions.length - 1];
-
   return (
     <motion.li layout whileHover={{ y: -3 }} transition={{ duration: 0.22 }}>
       <article className="project-card">
@@ -107,7 +105,6 @@ function ProjectCard({ project }: { project: Project }) {
         <div className="project-card-copy">
           <p className="project-card-description">{project.description}</p>
           <div className="project-card-footer">
-            {latestVersion && <span className="project-card-version">Latest MC {latestVersion}</span>}
             <div className="project-platforms" aria-label={`${project.name} official project pages`}>
               {project.platforms.curseforge && (
                 <a href={project.platforms.curseforge} target="_blank" rel="noreferrer">

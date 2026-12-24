@@ -43,7 +43,6 @@ export default async function ProjectPage({
   const { slug } = await params;
   const project = projects.find((item) => item.slug === slug);
   if (!project) notFound();
-  const latestVersion = project.minecraftVersions[project.minecraftVersions.length - 1];
 
   return (
     <main className="grid-page project-page">
@@ -68,10 +67,9 @@ export default async function ProjectPage({
           </div>
         </Reveal>
 
-        {(latestVersion || project.loaders.length > 0) && (
+        {project.loaders.length > 0 && (
           <Reveal className="project-metadata">
-            {latestVersion && <span>Latest listed: Minecraft {latestVersion}</span>}
-            {project.loaders.length > 0 && <span>Loaders: {project.loaders.join(" · ")}</span>}
+            <span>Loaders: {project.loaders.join(" · ")}</span>
           </Reveal>
         )}
       </div>

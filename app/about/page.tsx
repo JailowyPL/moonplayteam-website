@@ -1,15 +1,12 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { Reveal } from "@/components/motion";
-import { profiles } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Learn about MoonPlay Team, an independent Minecraft development team.",
+  description: "We’re committed to creating a variety of projects.",
   openGraph: {
     title: "About MoonPlay Team",
-    description: "An independent team making Minecraft modpacks, mods and resource packs.",
+    description: "We’re committed to creating a variety of projects.",
   },
 };
 
@@ -18,44 +15,16 @@ export default function About() {
     <main className="grid-page">
       <div className="grid-atmosphere grid-atmosphere-soft" aria-hidden="true" />
       <div className="wrap page-shell">
-        <Reveal className="page-intro about-intro">
-          <p className="eyebrow">About MoonPlay Team</p>
-          <h1>About MoonPlay Team.</h1>
-          <p>
-            MoonPlay Team is an independent Minecraft development team. Its
-            public catalog spans modpacks, utility and gameplay mods, and a
-            resource pack.
-          </p>
+        <Reveal className="about-history">
+          <h1 className="visually-hidden">About MoonPlay Team</h1>
+          <p>We’re committed to creating a variety of projects.</p>
+          <p>In particular, when creating mods, we strive to make them either unique (e.g., Pigs Can Poop) or useful for modpack creators (e.g., IntroCraft or MCE)</p>
+          <p>We started by creating Light Craft. Around the turn of 2022/2023, the project really took off. On April 1, 2023, a new project website (the current one) was launched, and unfortunately, the old download count (380,000) and old versions were lost :(.</p>
+          <p>NewCraft 1 and NewCraft 1.18 FORGE were also created during this period. Initially, these were supposed to be projects focused on adding all the elements from the Wild Update and other Vanilla+ add-ons, but… NewCraft 1 went in a slightly different direction, lol.</p>
+          <p>Then there was a hiatus. I didn’t feel like working on any more projects. I lost my motivation.</p>
+          <p>However, for the past year, I’ve been trying to rebuild what I had started-more professionally and with greater dedication. My motivation has returned, and we’re constantly working on something.</p>
+          <p>We created NewCraft 2, then the Modpack Core Essentials, then an update for Pigs Can Poop, then the LC Client, and our latest project is IntroCraft. We hope that these projects will one day gain as much popularity as the projects I worked on in the past.</p>
         </Reveal>
-
-        <section className="about-details" aria-label="About the projects">
-          <Reveal className="detail-panel">
-            <p className="eyebrow">The work</p>
-            <h2>Projects for players and pack makers.</h2>
-            <p>
-              Light Craft focuses on performance, and Constructa is made for
-              building. NewCraft 1 and 2 add quests and exploration. NewCraft
-              Forge 1.18 has been discontinued. Modpack Core Essentials and
-              IntroCraft provide tools for modpack creators.
-            </p>
-            <Link href="/projects/" className="text-link">Explore the project library <ArrowRight size={16} aria-hidden="true" /></Link>
-          </Reveal>
-          <Reveal className="detail-panel" delay={0.08}>
-            <p className="eyebrow">Official profiles</p>
-            <h2>Follow the releases at the source.</h2>
-            <p>
-              Project pages are the source for current files, version support
-              and loader details.
-            </p>
-            <div className="official-links">
-              {profiles.map((profile) => (
-                <a key={profile.name} href={profile.url} target="_blank" rel="noreferrer">
-                  {profile.name}<ArrowUpRight size={15} aria-hidden="true" />
-                </a>
-              ))}
-            </div>
-          </Reveal>
-        </section>
       </div>
     </main>
   );
