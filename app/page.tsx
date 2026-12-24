@@ -1,8 +1,27 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Blocks, Gauge, Sparkles } from "lucide-react";
-import { Directory, Hero, Art } from "@/components/ui";
+import { Directory, Hero } from "@/components/ui";
 import { Reveal } from "@/components/motion";
-import { discordUrl, featuredProjects } from "@/lib/data";
+import { MoonPassage } from "@/components/moon-passage";
+import { discordUrl, featuredProjects, moonplayLogo } from "@/lib/data";
+
+const principles = [
+  {
+    title: "Performance packs",
+    description: "Light Craft focuses on performance while keeping familiar Minecraft features.",
+    icon: Gauge,
+  },
+  {
+    title: "Building",
+    description: "Constructa adds decorative blocks and tools for building.",
+    icon: Blocks,
+  },
+  {
+    title: "Creator tools",
+    description: "Modpack Core Essentials adds client-side settings for modpack makers.",
+    icon: Sparkles,
+  },
+];
 
 export default function Home() {
   return (
@@ -10,72 +29,95 @@ export default function Home() {
       <Hero>
         <div className="hero-layout">
           <Reveal className="hero-copy">
-            <p className="eyebrow"><span className="signal-dot" /> Independent Minecraft development</p>
-            <h1>Beyond the ordinary Minecraft experience.</h1>
+            <p className="eyebrow"><span className="eyebrow-line" /> MoonPlay Team</p>
+            <h1>Minecraft projects, made by MoonPlay Team.</h1>
             <p className="hero-intro">
-              MoonPlay Team makes Minecraft modpacks, mods and texture packs for players
-              and creators who want more from the game.
+              Modpacks, mods and resource packs for Minecraft players and creators.
             </p>
             <div className="hero-actions">
               <Link href="/projects/" className="button button-primary">
-                Explore projects <ArrowRight size={17} aria-hidden="true" />
+                Explore projects <ArrowRight size={16} aria-hidden="true" />
               </Link>
-              <a href="#community" className="button button-quiet">Our community</a>
+              <a href="#community" className="button button-secondary">Discord</a>
             </div>
           </Reveal>
 
           <Reveal className="hero-showcase" delay={0.12}>
-            <div className="showcase-frame">
-              <Art name="Light Craft" className="showcase-art" />
-              <div className="showcase-shade" />
-              <div className="showcase-label">
-                <span className="showcase-kicker">Featured modpack</span>
-                <strong>Light Craft</strong>
-                <span>Performance, without changing the game.</span>
-              </div>
-              <Link href="/projects/light-craft/" className="showcase-link" aria-label="Explore Light Craft">
-                <ArrowUpRight size={19} aria-hidden="true" />
-              </Link>
+            <div className="hero-brand-frame">
+              <svg
+                className="hero-constellation"
+                viewBox="0 0 100 100"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <g className="hero-constellation-lines">
+                  <path d="M14 22 28 12 39 23 31 38 14 22" />
+                  <path d="M66 16 81 27 73 42 88 55" />
+                  <path d="M15 66 29 78 43 69" />
+                  <path d="M73 42 69 63 82 76" />
+                </g>
+                <g className="hero-constellation-stars">
+                  <circle className="constellation-star star-one" cx="14" cy="22" r=".8" />
+                  <circle className="constellation-star star-two" cx="28" cy="12" r=".65" />
+                  <circle className="constellation-star star-three" cx="39" cy="23" r=".55" />
+                  <circle className="constellation-star star-four" cx="31" cy="38" r=".7" />
+                  <circle className="constellation-star star-five" cx="66" cy="16" r=".7" />
+                  <circle className="constellation-star star-six" cx="81" cy="27" r=".55" />
+                  <circle className="constellation-star star-seven" cx="73" cy="42" r=".8" />
+                  <circle className="constellation-star star-eight" cx="88" cy="55" r=".65" />
+                  <circle className="constellation-star star-nine" cx="15" cy="66" r=".55" />
+                  <circle className="constellation-star star-ten" cx="29" cy="78" r=".75" />
+                  <circle className="constellation-star star-eleven" cx="43" cy="69" r=".55" />
+                  <circle className="constellation-star star-twelve" cx="69" cy="63" r=".6" />
+                  <circle className="constellation-star star-thirteen" cx="82" cy="76" r=".7" />
+                </g>
+              </svg>
+              <div className="hero-brand-orbit hero-brand-orbit-one" aria-hidden="true" />
+              <div className="hero-brand-orbit hero-brand-orbit-two" aria-hidden="true" />
+              <img src={moonplayLogo} alt="MoonPlay Team official crescent logo" width="96" height="96" />
+              <span>MoonPlay Team</span>
+              <span className="hero-brand-caption">Independent Minecraft projects</span>
             </div>
             <div className="showcase-foot">
-              <span>Made for the way you play.</span>
-              <span className="showcase-index">MOONPLAY TEAM <span>·</span> 01</span>
+              <span>Modpacks · Mods · Resource packs</span>
+              <span className="showcase-index">MOONPLAY TEAM <i>—</i> 01</span>
             </div>
           </Reveal>
         </div>
       </Hero>
 
-      <section className="section wrap" aria-labelledby="featured-title">
-        <Reveal className="section-heading">
-          <p className="eyebrow">A few ways to play</p>
-          <h2 id="featured-title">Made for different kinds of worlds.</h2>
-          <p>From a lighter-feeling game to big builds and long survival runs.</p>
-        </Reveal>
-        <Directory items={featuredProjects} showFilters={false} />
+      <MoonPassage />
+
+      <section className="section portfolio-section">
+        <div className="grid-atmosphere grid-atmosphere-soft" aria-hidden="true" />
+        <div className="wrap section-content">
+          <Reveal className="section-heading">
+            <p className="eyebrow">Selected projects</p>
+            <h2>Modpacks, mods and tools.</h2>
+            <p>Explore official MoonPlay Team releases from CurseForge and Modrinth.</p>
+          </Reveal>
+          <Directory items={featuredProjects} showFilters={false} searchable={false} className="project-grid-featured" />
+          <div className="section-footer-link">
+            <Link href="/projects/" className="text-link">Browse the full project library <ArrowRight size={16} aria-hidden="true" /></Link>
+          </div>
+        </div>
       </section>
 
-      <section className="section section-inset">
+      <section className="section philosophy-section">
         <div className="wrap">
           <Reveal className="section-heading">
-            <p className="eyebrow">Our philosophy</p>
-            <h2>Good play starts with the details.</h2>
+            <p className="eyebrow">What we make</p>
+            <h2>Three kinds of projects.</h2>
           </Reveal>
           <div className="principle-grid">
-            <Reveal className="principle" delay={0.04}>
-              <span className="principle-icon"><Gauge size={20} aria-hidden="true" /></span>
-              <h3>Performance</h3>
-              <p>Light Craft is designed to maximize FPS while leaving Minecraft’s mechanics untouched.</p>
-            </Reveal>
-            <Reveal className="principle" delay={0.1}>
-              <span className="principle-icon"><Blocks size={20} aria-hidden="true" /></span>
-              <h3>Creativity</h3>
-              <p>Constructa brings builders more decorative blocks and tools for detailed projects.</p>
-            </Reveal>
-            <Reveal className="principle" delay={0.16}>
-              <span className="principle-icon"><Sparkles size={20} aria-hidden="true" /></span>
-              <h3>Quality</h3>
-              <p>Core Essentials gives modpack creators thoughtful ways to personalize the player experience.</p>
-            </Reveal>
+            {principles.map(({ title, description, icon: Icon }, index) => (
+              <Reveal key={title} className="principle" delay={index * 0.06}>
+                <span className="principle-icon"><Icon size={19} aria-hidden="true" /></span>
+                <h3>{title}</h3>
+                <p>{description}</p>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>
@@ -83,18 +125,12 @@ export default function Home() {
       <section className="section wrap about-band">
         <Reveal className="about-copy">
           <p className="eyebrow">About MoonPlay Team</p>
-          <h2>We make the tools and worlds we want to play.</h2>
+          <h2>Independent Minecraft projects.</h2>
           <p>
-            MoonPlay Team is an independent Minecraft development team. We publish
-            modpacks, mods and texture packs on CurseForge and Modrinth, and keep
-            practical guides in our documentation.
+            MoonPlay Team makes modpacks, mods and resource packs. Follow our
+            official project pages for releases and project details.
           </p>
-          <Link href="/about/" className="text-link">More about the team <ArrowRight size={16} aria-hidden="true" /></Link>
-        </Reveal>
-        <Reveal className="about-note" delay={0.1}>
-          <span className="note-mark">“</span>
-          <p>You are what matter most to us.</p>
-          <span>MoonPlay Team · community welcome</span>
+          <Link href="/about/" className="text-link">About the team <ArrowRight size={16} aria-hidden="true" /></Link>
         </Reveal>
       </section>
 
@@ -102,12 +138,12 @@ export default function Home() {
         <div className="wrap community-inner">
           <Reveal>
             <p className="eyebrow">The community</p>
-            <h2>Better worlds are shared.</h2>
-            <p>Get help with Light Craft or find people to play multiplayer with.</p>
+            <h2>Join the Discord.</h2>
+            <p>Get help with Light Craft or find other players.</p>
           </Reveal>
           <Reveal delay={0.1}>
             <a href={discordUrl} target="_blank" rel="noreferrer" className="button button-primary">
-              Join our Discord <ArrowUpRight size={17} aria-hidden="true" />
+              Join the MoonPlay Discord <ArrowUpRight size={16} aria-hidden="true" />
             </a>
           </Reveal>
         </div>

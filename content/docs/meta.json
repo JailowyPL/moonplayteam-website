@@ -1,1 +1,3 @@
-{"pages":["index","our-texturepacks","our-mods","lc-client","our-modpacks"]}
+{
+  "pages": ["index", "our-modpacks", "our-mods", "our-texturepacks", "lc-client"]
+}

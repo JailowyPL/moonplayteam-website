@@ -2,76 +2,36 @@
 title: "Modpack Core Essentials"
 ---
 
-Lightweight client-side tools for modpack creators.
+Modpack Core Essentials (MCE) is a lightweight, client-side utility mod for modpack creators. It lets pack authors customize parts of the player's Minecraft client.
 
-## Modpack Core Essentials
+## Features
 
-Modpack Core Essentials is a lightweight, client-side utility mod for modpack creators.
+### Game window title and icon
 
-It gives modpack authors a clean toolset to customize a modpack without performance overhead.
+Set a title that matches the modpack and replace the default game window icon. The guide recommends an icon sized **64 × 64** or **32 × 32** pixels.
 
+### Welcome screen
 
-> This mod runs entirely on the client. You do not need to install it on a server.
+Choose whether a welcome screen appears on the first launch, on every startup or not at all. The guide suggests using it for greetings, announcements or changelogs.
 
+![MCE welcome screen settings](/docs-assets/99de310312cc.png)
 
-### Features
+### In-game settings
 
-#### Custom game window title
+MCE integrates with [ModMenu](https://modrinth.com/mod/modmenu), allowing supported settings to be changed in game.
 
-Set a custom Minecraft window title that matches your modpack name.
+![MCE settings in ModMenu](/docs-assets/22e2b2447ca3.png)
 
-Players see your modpack name in the game window title.
+Settings can also be edited in the configuration file.
 
-#### Custom window icon
+![MCE configuration screen](/docs-assets/2999d11c4a84.png)
 
-Replace the default Minecraft window icon with your own.
+## Installation and compatibility
 
-Use a `64x64` or `32x32` icon.
+The mod is client-side; the guide says it does not need to be installed on a server. ModMenu is recommended for in-game configuration.
 
-#### Configurable welcome screen
+Minecraft versions and supported loaders vary by file. Check the [official CurseForge](https://www.curseforge.com/minecraft/mc-mods/modpack-core-essentials) or [Modrinth](https://modrinth.com/project/modpack-core-essentials) listing before installing.
 
-<figure><img src="/docs-assets/99de310312cc.png" alt=""><figcaption></figcaption></figure>
+## Troubleshooting
 
-Show a welcome screen when players launch the game.
-
-You can show it once on first launch, never or on every startup.
-
-This works well for:
-
-* changelogs
-* announcements
-* greetings
-
-#### Full ModMenu integration
-
-<figure><img src="/docs-assets/22e2b2447ca3.png" alt=""><figcaption></figcaption></figure>
-
-Modpack Core Essentials integrates with ModMenu.
-
-You can edit settings in game without leaving Minecraft.
-
-### Configuration
-
-<figure><img src="/docs-assets/2999d11c4a84.png" alt=""><figcaption></figcaption></figure>
-
-You can configure the mod through ModMenu or by editing the config file directly.
-
-
-> Reloading the mod does not reload the window icon. Restart the game after changing the icon.
-
-
-### Requirements
-
-Recommended:
-
-* [ModMenu](https://modrinth.com/mod/modmenu) for in-game configuration
-
-### FAQ
-
-#### Is this mod client-side only?
-
-Yes. The mod runs fully on the client.
-
-#### What icon size should I use?
-
-Use `64x64` or `32x32`.
+Changing the window icon does not take effect by reloading the mod. Restart Minecraft after changing it.

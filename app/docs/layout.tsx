@@ -1,5 +1,6 @@
 import { DocsLayout } from "fumadocs-ui/layouts/docs";
 import { DocsProvider } from "@/components/docs-provider";
+import { moonplayLogo } from "@/lib/data";
 import { source } from "@/lib/source";
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -7,7 +8,15 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <DocsProvider>
         <DocsLayout
           tree={source.getPageTree()}
-          nav={{ title: "MoonPlay Team", url: "/" }}
+          nav={{
+            title: (
+              <span className="docs-brand">
+                <img src={moonplayLogo} alt="" width="27" height="27" />
+                MoonPlay Team
+              </span>
+            ),
+            url: "/",
+          }}
           themeSwitch={{ enabled: false }}
           links={[
             { text: "Projects", url: "/projects/" },

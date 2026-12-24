@@ -1,1 +1,11 @@
-{"title": "LC CLIENT", "pages": ["lc-client-light-craft-client", "adding-your-own-mods", "adjust-client-for-your-pc", "free-cape"]}
+{
+  "title": "LC Client",
+  "pages": [
+    "lc-client-light-craft-client",
+    "how-to-install",
+    "client-features",
+    "adding-your-own-mods",
+    "adjust-client-for-your-pc",
+    "free-cape"
+  ]
+}

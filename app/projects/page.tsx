@@ -1,29 +1,31 @@
 import type { Metadata } from "next";
-import { Directory } from "@/components/ui";
 import { Reveal } from "@/components/motion";
+import { Directory } from "@/components/ui";
 
 export const metadata: Metadata = {
   title: "Projects",
-  description: "Explore MoonPlay Team modpacks, mods, texture packs and client projects.",
+  description: "Browse the official MoonPlay Team Minecraft modpacks, mods and resource packs.",
   openGraph: {
     title: "MoonPlay Team projects",
-    description: "Modpacks, mods, texture packs and client projects from MoonPlay Team.",
+    description: "Browse official Minecraft projects from MoonPlay Team.",
   },
 };
 
 export default function Projects() {
   return (
-    <main className="wrap page-shell">
-      <Reveal className="page-intro">
-        <p className="eyebrow">The project library</p>
-        <h1>Projects</h1>
-        <p>Find a new world to explore, a build to start, or a tool for your own modpack.</p>
-      </Reveal>
-      <Directory />
-      <p className="directory-note">
-        Project guides and detailed instructions are available in the{" "}
-        <a href="/docs/">documentation library</a>.
-      </p>
+    <main className="grid-page">
+      <div className="grid-atmosphere grid-atmosphere-soft" aria-hidden="true" />
+      <div className="wrap page-shell">
+        <Reveal className="page-intro">
+          <p className="eyebrow">Project library</p>
+          <h1>MoonPlay Team projects.</h1>
+          <p>
+            Browse the official MoonPlay Team listings, then follow the
+            platform link for project files and details.
+          </p>
+        </Reveal>
+        <Directory />
+      </div>
     </main>
   );
 }

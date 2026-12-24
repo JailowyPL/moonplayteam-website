@@ -1,8 +1,8 @@
 ---
-title: "Adjust the client for your PC"
+title: Adjust LC Client for your PC
+description: Memory and mod troubleshooting notes for LC Client.
 ---
 
-Tune LC Client for your PC.
+Start with the recommendations for [allocating memory](/docs/lc-client/adjust-client-for-your-pc/allocate-ram/). If the client becomes unstable while loading worlds, the guide also explains how to [remove C2ME](/docs/lc-client/adjust-client-for-your-pc/remove-c2me/).
 
-- [Allocate RAM](/docs/lc-client/adjust-client-for-your-pc/allocate-ram/): choose how much memory the game gets.
-- [Remove C2ME](/docs/lc-client/adjust-client-for-your-pc/remove-c2me/): for PCs with little RAM.
+Change one setting at a time and back up important worlds before modifying the profile.

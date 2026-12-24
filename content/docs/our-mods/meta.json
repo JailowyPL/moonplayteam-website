@@ -1,1 +1,7 @@
-{"title": "Our Mods", "pages": ["pigs-can-poop", "modpack-core-essentials"]}
+{
+  "title": "Mods",
+  "pages": [
+    "modpack-core-essentials",
+    "introcraft"
+  ]
+}

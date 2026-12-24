@@ -1,36 +1,12 @@
 ---
-title: "NewCraft Forge 1.18"
+title: NewCraft Forge 1.18
+description: A Vanilla+ survival modpack for Forge 1.18.1.
 ---
 
-NewCraft Forge 1.18 is a Vanilla+ modpack built for improved survival on Forge. It adds exploration, world upgrades, farming content, pets, and quality-of-life mods.
+~~NewCraft Forge 1.18 is a Vanilla+ survival pack.~~ **Discontinued.** The former pack's guide described exploration and world-generation additions, farming, pets, building blocks and quality-of-life mods, including Aquaculture 2, JEI and AppleSkin.
 
+## Compatibility and updates
 
-> Back up your world before each update.
+The archived guide lists Minecraft **1.18.1** and **Forge**. Existing files may remain on the [CurseForge listing](https://www.curseforge.com/minecraft/modpacks/newcraft-forge); this pack is no longer maintained.
 
-
-### What NewCraft Forge 1.18 adds
-
-* 1.19 Wild Update-inspired content for older Forge gameplay.
-* New biomes, dungeons, mobs, and better world variety.
-* New crops, foods, farming items, and extra pets.
-* More building blocks, unlocked recipes, and useful utility mods.
-* Aquaculture 2, JEI, AppleSkin, and other quality-of-life improvements.
-
-
-### Modpack info
-
-* Minecraft `1.18.1`
-* Loader `Forge`
-
-### Latest release
-
-* Current version: `NewCraft [FORGE] - 1.18.1 - 0.1.0`
-
-### Recommended memory
-
-* Server RAM: `4 GB`
-* Allocated RAM: `6 GB`
-
-### Downloads
-
-* [Get NewCraft Forge 1.18 on CurseForge](https://www.curseforge.com/minecraft/modpacks/newcraft-forge)
+The earlier team guide named release `NewCraft [FORGE] - 1.18.1 - 0.1.0` and suggested **4 GB** for a server and **6 GB** allocated to the client. These are historical notes, not current requirements.
