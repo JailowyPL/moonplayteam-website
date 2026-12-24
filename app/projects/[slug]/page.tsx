@@ -17,10 +17,10 @@ export async function generateMetadata({
   const project = projects.find((item) => item.slug === slug);
   if (!project) return {};
   return {
-    title: project.status ? `${project.status}: ${project.name}` : project.name,
+    title: "MoonPlay Team",
     description: project.description,
     openGraph: {
-      title: `${project.name} — MoonPlay Team`,
+      title: "MoonPlay Team",
       description: project.description,
       images: [{ url: project.image, alt: project.imageAlt }],
     },
@@ -67,11 +67,6 @@ export default async function ProjectPage({
           </div>
         </Reveal>
 
-        {project.loaders.length > 0 && (
-          <Reveal className="project-metadata">
-            <span>Loaders: {project.loaders.join(" · ")}</span>
-          </Reveal>
-        )}
       </div>
     </main>
   );

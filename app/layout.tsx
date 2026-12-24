@@ -9,13 +9,13 @@ const description =
   "Minecraft modpacks, mods and resource packs by MoonPlay Team.";
 
 export const metadata: Metadata = {
-  title: {
-    default: "MoonPlay Team — Minecraft projects",
-    template: "%s — MoonPlay Team",
+  title: "MoonPlay Team",
+  icons: {
+    icon: moonplayLogo,
   },
   description,
   openGraph: {
-    title: "MoonPlay Team — Minecraft projects",
+    title: "MoonPlay Team",
     description,
     siteName: "MoonPlay Team",
     type: "website",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "MoonPlay Team — Minecraft projects",
+    title: "MoonPlay Team",
     description,
     images: [
       moonplayLogo,
@@ -58,6 +58,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               <Link href="/about/">About</Link>
               <Link href="/docs/">Guides</Link>
               <Link href="/contact/">Contact</Link>
+              <Link href="/create-with-us/">Create with us</Link>
               <Link href="/#community" className="nav-community">Community <span aria-hidden="true">↗</span></Link>
             </div>
           </nav>

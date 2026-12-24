@@ -9,7 +9,7 @@ export const generateStaticParams = () => source.generateParams();
 export async function generateMetadata({ params }: Props) {
   const page = source.getPage((await params).slug);
   return {
-    title: page?.data.title,
+    title: "MoonPlay Team",
     description: page?.data.description,
   };
 }

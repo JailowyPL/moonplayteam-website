@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { Reveal } from "@/components/motion";
 
 export const metadata: Metadata = {
-  title: "About",
+  title: "MoonPlay Team",
   description: "We’re committed to creating a variety of projects.",
   openGraph: {
-    title: "About MoonPlay Team",
+    title: "MoonPlay Team",
     description: "We’re committed to creating a variety of projects.",
   },
 };

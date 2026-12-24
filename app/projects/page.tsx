@@ -3,10 +3,10 @@ import { Reveal } from "@/components/motion";
 import { Directory } from "@/components/ui";
 
 export const metadata: Metadata = {
-  title: "Projects",
+  title: "MoonPlay Team",
   description: "Browse the official MoonPlay Team Minecraft modpacks, mods and resource packs.",
   openGraph: {
-    title: "MoonPlay Team projects",
+    title: "MoonPlay Team",
     description: "Browse official Minecraft projects from MoonPlay Team.",
   },
 };

@@ -18,7 +18,6 @@ export default function Home() {
               </Link>
               <a href="#community" className="button button-secondary">Discord</a>
             </div>
-            <p className="hero-availability">available both on CurseForge and Modrinth</p>
           </Reveal>
         </div>
       </Hero>
@@ -41,7 +40,7 @@ export default function Home() {
           <Reveal>
             <p className="eyebrow">The community</p>
             <h2>Join the Discord.</h2>
-            <p>Get help with Light Craft or find other players.</p>
+            <p>Get help with our projects or find other players.</p>
           </Reveal>
           <Reveal delay={0.1}>
             <a href={discordUrl} target="_blank" rel="noreferrer" className="button button-primary">
