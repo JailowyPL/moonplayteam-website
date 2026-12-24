@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { useMemo, useState } from "react";
 import { ArrowRight, ArrowUpRight, Search } from "lucide-react";
 import { projects, projectHref, type Project, type ProjectCategory } from "@/lib/data";
+import { ConnectedParticles } from "@/components/connected-particles";
 
 export function Motion({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -37,12 +38,8 @@ export function Art({
   loading?: "eager" | "lazy";
 }) {
   const [unavailable, setUnavailable] = useState(false);
-  const image = src ?? project?.bannerImage ?? project?.image;
-  const imageDescription =
-    alt ??
-    (project?.bannerImage
-      ? `${project.name} official project artwork`
-      : project?.imageAlt ?? "");
+  const image = src ?? project?.image;
+  const imageDescription = alt ?? project?.imageAlt ?? "";
 
   if (!image || unavailable) {
     return (
@@ -69,60 +66,60 @@ export function Art({
 
 export function Hero({ children }: { children: React.ReactNode }) {
   return (
-    <section
-      className="hero"
-      onPointerMove={(event) => {
-        const bounds = event.currentTarget.getBoundingClientRect();
-        event.currentTarget.style.setProperty("--pointer-x", `${event.clientX - bounds.left}px`);
-        event.currentTarget.style.setProperty("--pointer-y", `${event.clientY - bounds.top}px`);
-      }}
-    >
-      <div className="grid-atmosphere grid-atmosphere-hero" aria-hidden="true" />
+    <section className="hero">
+      <ConnectedParticles />
       <div className="wrap hero-content">{children}</div>
     </section>
   );
 }
 
 function ProjectCard({ project }: { project: Project }) {
+  const latestVersion = project.minecraftVersions[project.minecraftVersions.length - 1];
+
   return (
     <motion.li layout whileHover={{ y: -3 }} transition={{ duration: 0.22 }}>
       <article className="project-card">
-        <Link
-          href={projectHref(project)}
-          className="project-card-image-link"
-          aria-label={`View ${project.name} details`}
-        >
-          <Art
-            project={project}
-            src={project.image}
-            alt={`${project.name} project icon`}
-            className="project-card-art"
-          />
-        </Link>
-        <div className="project-card-copy">
-          <div className="project-card-meta">
-            <span>{project.category}</span>
-            {(project.status || project.notice) && (
-              <span className="project-status">{project.status ?? "Project note"}</span>
-            )}
+        <div className="project-card-header">
+          <Link
+            href={projectHref(project)}
+            className="project-card-image-link"
+            aria-label={`View ${project.name} details`}
+          >
+            <Art
+              project={project}
+              src={project.image}
+              alt={`${project.name} project icon`}
+              className="project-card-art"
+            />
+          </Link>
+          <div className="project-card-heading">
+            <div className="project-card-meta">
+              <span>{project.category}</span>
+              {project.status && <span className="project-status">{project.status}</span>}
+            </div>
+            <h3>
+              <Link href={projectHref(project)}>
+                {project.status === "Discontinued" ? <s>{project.name}</s> : project.name}
+              </Link>
+            </h3>
           </div>
-          <h3>
-            <Link href={projectHref(project)}>
-              {project.status === "Discontinued" ? <s>{project.name}</s> : project.name}
-            </Link>
-          </h3>
+        </div>
+        <div className="project-card-copy">
           <p className="project-card-description">{project.description}</p>
-          <div className="project-platforms" aria-label="Official project pages">
-            {project.platforms.curseforge && (
-              <a href={project.platforms.curseforge} target="_blank" rel="noreferrer">
-                CurseForge <ArrowUpRight size={13} aria-hidden="true" />
-              </a>
-            )}
-            {project.platforms.modrinth && (
-              <a href={project.platforms.modrinth} target="_blank" rel="noreferrer">
-                Modrinth <ArrowUpRight size={13} aria-hidden="true" />
-              </a>
-            )}
+          <div className="project-card-footer">
+            {latestVersion && <span className="project-card-version">Latest MC {latestVersion}</span>}
+            <div className="project-platforms" aria-label={`${project.name} official project pages`}>
+              {project.platforms.curseforge && (
+                <a href={project.platforms.curseforge} target="_blank" rel="noreferrer">
+                  CurseForge <ArrowUpRight size={13} aria-hidden="true" />
+                </a>
+              )}
+              {project.platforms.modrinth && (
+                <a href={project.platforms.modrinth} target="_blank" rel="noreferrer">
+                  Modrinth <ArrowUpRight size={13} aria-hidden="true" />
+                </a>
+              )}
+            </div>
           </div>
         </div>
       </article>

@@ -19,10 +19,7 @@ export default function Projects() {
         <Reveal className="page-intro">
           <p className="eyebrow">Project library</p>
           <h1>MoonPlay Team projects.</h1>
-          <p>
-            Browse the official MoonPlay Team listings, then follow the
-            platform link for project files and details.
-          </p>
+          <p>Modpacks, mods and resource packs, with links to their official listings.</p>
         </Reveal>
         <Directory />
       </div>

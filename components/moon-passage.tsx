@@ -23,15 +23,10 @@ export function MoonPassage() {
     <section
       ref={sectionRef}
       className="moon-passage"
-      aria-labelledby="moon-passage-title"
+      aria-label="MoonPlay Team scroll animation"
     >
       <div className="grid-atmosphere grid-atmosphere-soft" aria-hidden="true" />
       <div className="moon-scene">
-        <div className="moon-copy">
-          <p className="eyebrow">MoonPlay Team</p>
-          <h2 id="moon-passage-title">New ways to build, explore and play.</h2>
-          <p>Modpacks, mods and resource packs for Minecraft.</p>
-        </div>
         <motion.div
           className="moon-orbit"
           style={
