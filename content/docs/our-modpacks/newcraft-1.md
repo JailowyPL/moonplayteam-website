@@ -1,36 +1,10 @@
 ---
-title: "NewCraft 1"
+title: NewCraft 1
+description: A survival pack with quests, exploration and technology.
 ---
 
-NewCraft 1 is a large modpack built for longer survival play.
+We made NewCraft 1 for longer survival sessions. It includes quests and optional goals, new biomes and dungeons, technology and automation with Create, and additional dimensions such as the End, Nether and Twilight Forest.
 
+It also adds crops, food, pets, building blocks and quality-of-life mods.
 
-> Want the newer pack? Try [NewCraft 2](/docs/our-modpacks/newcraft-2/).
-
-
-### What NewCraft 1 adds
-
-* Quest content for guided progression and optional goals.
-* New biomes, dungeons, mobs, and better exploration flow.
-* Tech and automation systems, including Create.
-* Better End, Better Nether, Twilight Forest, and more dimension mods.
-* New crops, foods, pets, building blocks, and quality-of-life mods.
-
-
-### Modpack info
-
-* Minecraft `1.19.2`
-* Loader `Fabric`
-
-### Latest release
-
-* Current version: `NewCraft I - 0.4.2`
-
-### Recommended memory
-
-* Server RAM: `6 GB`
-* Allocated RAM: `7 GB`
-
-### Downloads
-
-* [Browse MoonPlay Team projects on CurseForge](https://www.curseforge.com/members/moonplayteam/projects)
+Get the files from [CurseForge](https://www.curseforge.com/minecraft/modpacks/newcraft-fabric). For our newer pack, see [NewCraft 2](/docs/our-modpacks/newcraft-2/).

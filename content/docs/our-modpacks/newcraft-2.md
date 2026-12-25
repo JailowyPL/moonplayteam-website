@@ -1,26 +1,8 @@
 ---
-title: "NewCraft 2"
+title: NewCraft 2
+description: A kitchen sink pack with quests, exploration, technology and extra dimensions.
 ---
 
-NewCraft 2 is a large Minecraft modpack built for long survival play. It combines quests, exploration, tech, Create, new mobs, and extra dimensions.
+We made NewCraft 2 as a kitchen sink modpack with quests, exploration, technology, Create and additional dimensions. It also includes new biomes and dungeons, automation and new mobs.
 
-
-> NewCraft 2 is currently in beta. Back up your world before each update.
-
-
-### What NewCraft 2 adds
-
-* Quest content for guided progression and optional goals.
-* New biomes and dungeons for exploration-heavy worlds.
-* Tech and automation systems, including Create.
-* New mobs and dimensions for longer progression.
-
-
-### Modpack info
-
-* Minecraft `1.21.1`
-* Loader `NeoForge`
-
-### Downloads
-
-* [Get NewCraft 2 on CurseForge](https://www.curseforge.com/minecraft/modpacks/newcraft-ii)
+Get the pack from [CurseForge](https://www.curseforge.com/minecraft/modpacks/newcraft-ii). Back up your worlds before updating.

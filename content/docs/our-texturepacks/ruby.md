@@ -2,8 +2,6 @@
 title: "RUBY!"
 ---
 
-RUBY! brings back rubies: it replaces emerald textures, including ores, blocks and villager trading slots.
+Our RUBY! resource pack replaces emerald textures with ruby designs, including emerald ore, blocks and the villager trading interface.
 
-![RUBY! textures](/docs-assets/212758b06071.png)
-
-[Download on CurseForge](https://www.curseforge.com/minecraft/texture-packs/ruby)
+Get it from [CurseForge](https://www.curseforge.com/minecraft/texture-packs/ruby).

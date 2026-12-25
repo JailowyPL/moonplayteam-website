@@ -2,14 +2,14 @@
 title: "Get a free cape"
 ---
 
-You can get a free cape through [MinecraftCapes](https://minecraftcapes.net/). Only players who also use MinecraftCapes will see it.
+You can use the third-party [MinecraftCapes](https://minecraftcapes.net/) service for a cape. Only players who also use that service can see it; it is not a vanilla Minecraft cape.
 
 ## 1. Create an account
-Register with your Minecraft (Microsoft) account, or use the join-the-server method.
+Follow the service's account or server-linking instructions. Do not share your Microsoft account password with a third-party site.
 
 ## 2. Choose a cape
-- **From the gallery:** open **Gallery**, pick, create or generate a cape (animated ones too) and download it.
+- **From the gallery:** open **Gallery**, choose or create a cape, then download it.
 - **Your own file:** open **Profile → Editor → Upload Cape**, upload a `.png` and save.
 
 ## 3. Launch Light Craft
-Your cape is ready.
+Launch LC Client after completing the service setup. If the cape does not appear, check the service's troubleshooting guidance. We do not operate MinecraftCapes.

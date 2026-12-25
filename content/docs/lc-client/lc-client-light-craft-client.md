@@ -2,15 +2,14 @@
 title: "LC Client (Light Craft Client)"
 ---
 
-LC Client is a Minecraft client built on **Light Craft**. It combines performance optimizations with a selection of mods and features you may know from Lunar, Badlion or LabyMod. You only need the CurseForge or Modrinth app.
+We built LC Client on Light Craft with performance optimizations, gameplay features and cosmetics.
 
-## What you get
-- Performance optimizations from Light Craft for smoother, more stable gameplay.
-- Quality-of-life features such as Keystrokes and Custom Crosshair.
-- Free capes, emotes and other cosmetics.
-- Weekly updates.
+## In these docs
 
-## Make it yours
-- [Add your own mods](/docs/lc-client/adding-your-own-mods/)
-- [Allocate RAM](/docs/lc-client/adjust-client-for-your-pc/allocate-ram/)
-- [Get a free cape](/docs/lc-client/free-cape/)
+- [Install LC Client](/docs/lc-client/how-to-install/)
+- [Explore its features](/docs/lc-client/client-features/)
+- [Add compatible mods](/docs/lc-client/adding-your-own-mods/)
+- [Adjust memory](/docs/lc-client/adjust-client-for-your-pc/allocate-ram/)
+- [Get a cosmetic cape](/docs/lc-client/free-cape/)
+
+Get LC Client from [CurseForge](https://www.curseforge.com/minecraft/modpacks/lightcraftclient).

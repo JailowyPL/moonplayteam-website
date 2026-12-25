@@ -1,55 +1,31 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/motion";
-import { profiles } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "About",
-  description: "Meet MoonPlay Team, an independent Minecraft development team.",
+  title: "MoonPlay Team",
+  description: "We’re committed to creating a variety of projects.",
   openGraph: {
-    title: "About MoonPlay Team",
-    description: "An independent Minecraft development team making modpacks, mods and texture packs.",
+    title: "MoonPlay Team",
+    description: "We’re committed to creating a variety of projects.",
   },
 };
 
 export default function About() {
   return (
-    <main className="wrap page-shell">
-      <Reveal className="page-intro about-intro">
-        <p className="eyebrow">About MoonPlay Team</p>
-        <h1>Made for Minecraft players and creators.</h1>
-        <p>
-          MoonPlay Team is an independent Minecraft development team creating
-          modpacks, mods and texture packs.
-        </p>
-      </Reveal>
-
-      <section className="about-details">
-        <Reveal className="detail-panel">
-          <p className="eyebrow">What we make</p>
-          <h2>Different projects, one shared love of the game.</h2>
-          <p>
-            Light Craft focuses on performance. Constructa is built around
-            building. NewCraft 2 brings quests, exploration and technology into
-            long survival play. Modpack Core Essentials gives creators a
-            lightweight set of client-side customization tools.
-          </p>
-          <Link href="/projects/" className="text-link">Explore the projects <ArrowRight size={16} aria-hidden="true" /></Link>
+    <main className="grid-page">
+      <div className="grid-atmosphere grid-atmosphere-soft" aria-hidden="true" />
+      <div className="wrap page-shell">
+        <Reveal className="about-history">
+          <h1 className="visually-hidden">About MoonPlay Team</h1>
+          <p>We’re committed to creating a variety of projects.</p>
+          <p>In particular, when creating mods, we strive to make them either unique (e.g., Pigs Can Poop) or useful for modpack creators (e.g., IntroCraft or MCE)</p>
+          <p>We started by creating Light Craft. Around the turn of 2022/2023, the project really took off. On April 1, 2023, a new project website (the current one) was launched, and unfortunately, the old download count (380,000) and old versions were lost :(.</p>
+          <p>NewCraft 1 and NewCraft 1.18 FORGE were also created during this period. Initially, these were supposed to be projects focused on adding all the elements from the Wild Update and other Vanilla+ add-ons, but… NewCraft 1 went in a slightly different direction, lol.</p>
+          <p>Then there was a hiatus. I didn’t feel like working on any more projects. I lost my motivation.</p>
+          <p>However, for the past year, I’ve been trying to rebuild what I had started-more professionally and with greater dedication. My motivation has returned, and we’re constantly working on something.</p>
+          <p>We created NewCraft 2, then the Modpack Core Essentials, then an update for Pigs Can Poop, then the LC Client, and our latest project is IntroCraft. We hope that these projects will one day gain as much popularity as the projects I worked on in the past.</p>
         </Reveal>
-        <Reveal className="detail-panel" delay={0.08}>
-          <p className="eyebrow">Where to find us</p>
-          <h2>Follow MoonPlay Team</h2>
-          <p>Our official project profiles are on CurseForge and Modrinth.</p>
-          <div className="official-links">
-            {profiles.map((profile) => (
-              <a key={profile.name} href={profile.url} target="_blank" rel="noreferrer">
-                {profile.name}<ArrowRight size={16} aria-hidden="true" />
-              </a>
-            ))}
-          </div>
-        </Reveal>
-      </section>
+      </div>
     </main>
   );
 }

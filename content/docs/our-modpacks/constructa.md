@@ -1,23 +1,8 @@
 ---
-title: "Constructa"
+title: Constructa
+description: A modpack for building, decoration and performance.
 ---
 
-Constructa is a Minecraft modpack built for builders. It improves your building fun, and keeps performance stable.
+We made Constructa for building, with decorative blocks, building tools, quality-of-life additions and performance improvements.
 
-### What Constructa adds
-
-* More decorative blocks for cleaner builds and better detail.
-* Building tools.
-* QOL improvements.
-* Performance optimizations for stable FPS.
-
-
-### Compatibility
-
-* Minecraft `1.21.1`
-* Loader `NeoForge`
-
-
-### Downloads
-
-* [Get Constructa on CurseForge](https://www.curseforge.com/minecraft/modpacks/constructa)
+Get Constructa from [CurseForge](https://www.curseforge.com/minecraft/modpacks/constructa).

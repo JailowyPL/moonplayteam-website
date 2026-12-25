@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
-import { Art } from "@/components/ui";
 import { Reveal } from "@/components/motion";
-import { featuredProjects } from "@/lib/data";
+import { projects } from "@/lib/data";
 
 export const dynamicParams = false;
-export const generateStaticParams = () => featuredProjects.map(({ slug }) => ({ slug }));
+export const generateStaticParams = () => projects.map(({ slug }) => ({ slug }));
 
 export async function generateMetadata({
   params,
@@ -15,13 +14,25 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const project = featuredProjects.find((item) => item.slug === slug);
+  const project = projects.find((item) => item.slug === slug);
   if (!project) return {};
   return {
-    title: project.name,
+    title: "MoonPlay Team",
     description: project.description,
-    openGraph: { title: `${project.name} — MoonPlay Team`, description: project.description },
+    openGraph: {
+      title: "MoonPlay Team",
+      description: project.description,
+      images: [{ url: project.image, alt: project.imageAlt }],
+    },
   };
+}
+
+function PlatformLink({ label, href }: { label: string; href: string }) {
+  return (
+    <a className="button button-secondary" href={href} target="_blank" rel="noreferrer">
+      Download on {label}<ArrowUpRight size={15} aria-hidden="true" />
+    </a>
+  );
 }
 
 export default async function ProjectPage({
@@ -30,50 +41,33 @@ export default async function ProjectPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const project = featuredProjects.find((item) => item.slug === slug);
+  const project = projects.find((item) => item.slug === slug);
   if (!project) notFound();
 
   return (
-    <main className="wrap page-shell project-page">
-      <Link href="/projects/" className="back-link"><ArrowLeft size={16} aria-hidden="true" /> All projects</Link>
-      <Reveal className="project-detail-hero">
-        <div className="project-detail-copy">
-          <p className="eyebrow">{project.type} <span>·</span> MoonPlay Team</p>
-          <h1>{project.name}</h1>
-          <p className="project-detail-description">{project.description}</p>
-          {project.status && <p className="project-status"><span className="signal-dot" /> Currently in {project.status.toLowerCase()} — back up your world before updating.</p>}
-          <div className="project-actions">
-            <Link href={project.doc} className="button button-primary">Read the documentation <ArrowUpRight size={16} aria-hidden="true" /></Link>
+    <main className="grid-page project-page">
+      <div className="grid-atmosphere grid-atmosphere-detail" aria-hidden="true" />
+      <div className="wrap page-shell project-shell">
+        <Link href="/projects/" className="back-link"><ArrowLeft size={15} aria-hidden="true" /> All projects</Link>
+        <Reveal className="project-detail-hero">
+          <div className="project-detail-copy">
+            <p className="eyebrow">
+              {project.category}
+              {project.status && <span className="project-detail-status">· {project.status}</span>}
+            </p>
+            <h1>{project.status === "Discontinued" ? <s>{project.name}</s> : project.name}</h1>
+            <p className="project-detail-description">{project.description}</p>
+            <div className="project-actions">
+              {project.platforms.curseforge && <PlatformLink label="CurseForge" href={project.platforms.curseforge} />}
+              {project.platforms.modrinth && <PlatformLink label="Modrinth" href={project.platforms.modrinth} />}
+              <Link href={project.documentation} className="button button-primary">
+                Documentation <ArrowRight size={15} aria-hidden="true" />
+              </Link>
+            </div>
           </div>
-        </div>
-        <Art name={project.name} className="project-detail-art" />
-      </Reveal>
+        </Reveal>
 
-      <div className="project-detail-grid">
-        <Reveal className="detail-panel">
-          <p className="eyebrow">At a glance</p>
-          <h2>What it brings</h2>
-          <ul className="detail-list">
-            {project.highlights?.map((highlight) => <li key={highlight}>{highlight}</li>)}
-          </ul>
-          {project.specification && <p className="specification">{project.specification}</p>}
-        </Reveal>
-        <Reveal className="detail-panel" delay={0.08}>
-          <p className="eyebrow">Official links</p>
-          <h2>Find the project</h2>
-          <div className="official-links">
-            {project.links?.map((link) => (
-              <a key={link.url} href={link.url} target="_blank" rel="noreferrer">
-                {link.label}<ArrowUpRight size={16} aria-hidden="true" />
-              </a>
-            ))}
-            <Link href={project.doc}>MoonPlay Team documentation<ArrowUpRight size={16} aria-hidden="true" /></Link>
-          </div>
-        </Reveal>
       </div>
-      <p className="project-source-note">
-        Project details are based on the MoonPlay Team documentation. Check the linked project page for its current availability.
-      </p>
     </main>
   );
 }
