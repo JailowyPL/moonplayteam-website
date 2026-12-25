@@ -40,7 +40,7 @@ export default function Home() {
           <Reveal>
             <p className="eyebrow">The community</p>
             <h2>Join the Discord.</h2>
-            <p>Get help with our projects or find other players.</p>
+            <p>Ask about our projects or find people to play with.</p>
           </Reveal>
           <Reveal delay={0.1}>
             <a href={discordUrl} target="_blank" rel="noreferrer" className="button button-primary">

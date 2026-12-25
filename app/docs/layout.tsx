@@ -22,6 +22,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             { text: "Projects", url: "/projects/" },
             { text: "About", url: "/about/" },
             { text: "Contact", url: "/contact/" },
+            { text: "Create with us", url: "/create-with-us/" },
           ]}
         >
           {children}

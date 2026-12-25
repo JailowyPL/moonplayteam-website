@@ -10,6 +10,9 @@ import { ConnectedParticles } from "@/components/connected-particles";
 
 export function Motion({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  if (pathname.startsWith("/docs")) {
+    return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
+  }
   return (
     <MotionConfig reducedMotion="user">
       <motion.div
@@ -75,7 +78,12 @@ export function Hero({ children }: { children: React.ReactNode }) {
 
 function ProjectCard({ project }: { project: Project }) {
   return (
-    <motion.li layout whileHover={{ y: -3 }} transition={{ duration: 0.22 }}>
+    <motion.li
+      layout
+      whileHover={{ y: -3 }}
+      whileTap={{ scale: 0.985 }}
+      transition={{ duration: 0.22, ease: "easeOut" }}
+    >
       <article className="project-card">
         <div className="project-card-header">
           <Link

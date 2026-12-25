@@ -203,6 +203,23 @@ export const projects: Project[] = [
     documentation: "/docs/our-mods/introcraft/",
   },
   {
+    slug: "pigs-can-poop",
+    name: "Pigs Can Poop",
+    listingName: "Pigs Can Poop!",
+    category: "Mods",
+    description:
+      "Pigs can now poop, and their poop has uses including fuel, tools, armor and food.",
+    image:
+      "https://media.forgecdn.net/avatars/thumbnails/2193/106/256/256/639299218251013662.png",
+    imageAlt: "Pigs Can Poop official CurseForge project icon",
+    minecraftVersions: [],
+    loaders: [],
+    platforms: {
+      curseforge: "https://www.curseforge.com/minecraft/mc-mods/pigs-can-poop",
+    },
+    documentation: "/docs/our-mods/pigs-can-poop/",
+  },
+  {
     slug: "ruby",
     name: "RUBY!",
     listingName: "RUBY!",

@@ -40,11 +40,12 @@ export function ConnectedParticles() {
             const dx = pointer.x - particle.x;
             const dy = pointer.y - particle.y;
             const distance = Math.hypot(dx, dy);
-            const radius = 190;
+            const radius = 240;
             if (distance < radius && distance > 0) {
               const influence = 1 - distance / radius;
-              particle.x += dx * influence * seconds * 0.12;
-              particle.y += dy * influence * seconds * 0.12;
+              const force = influence * influence * seconds * 3.2;
+              particle.x += dx * force;
+              particle.y += dy * force;
             }
           }
 
@@ -55,7 +56,7 @@ export function ConnectedParticles() {
         }
       }
 
-      const connectionDistance = Math.min(172, Math.max(118, width * 0.13));
+      const connectionDistance = Math.min(180, Math.max(124, width * 0.14));
       for (let index = 0; index < particles.length; index += 1) {
         const particle = particles[index];
         for (let otherIndex = index + 1; otherIndex < particles.length; otherIndex += 1) {
@@ -64,7 +65,7 @@ export function ConnectedParticles() {
           if (distance >= connectionDistance) continue;
 
           context.beginPath();
-          context.strokeStyle = `rgba(205, 208, 207, ${(1 - distance / connectionDistance) * 0.28})`;
+          context.strokeStyle = `rgba(205, 208, 207, ${(1 - distance / connectionDistance) * 0.3})`;
           context.lineWidth = 0.65;
           context.moveTo(particle.x, particle.y);
           context.lineTo(other.x, other.y);
@@ -73,10 +74,10 @@ export function ConnectedParticles() {
 
         if (pointer.active) {
           const distance = Math.hypot(pointer.x - particle.x, pointer.y - particle.y);
-          if (distance < 190) {
+          if (distance < 240) {
             context.beginPath();
-            context.strokeStyle = `rgba(224, 222, 214, ${(1 - distance / 190) * 0.24})`;
-            context.lineWidth = 0.7;
+            context.strokeStyle = `rgba(224, 222, 214, ${(1 - distance / 240) * 0.34})`;
+            context.lineWidth = 0.85;
             context.moveTo(pointer.x, pointer.y);
             context.lineTo(particle.x, particle.y);
             context.stroke();
@@ -120,13 +121,13 @@ export function ConnectedParticles() {
       canvas.height = Math.max(1, Math.round(height * scale));
       context.setTransform(scale, 0, 0, scale, 0, 0);
 
-      const count = Math.min(125, Math.max(32, Math.round((width * height) / 11500)));
+      const count = Math.min(180, Math.max(45, Math.round((width * height) / 8500)));
       particles = Array.from({ length: count }, () => ({
         x: Math.random() * width,
         y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 5,
-        vy: (Math.random() - 0.5) * 5,
-        radius: 0.85 + Math.random(),
+        vx: (Math.random() - 0.5) * 7,
+        vy: (Math.random() - 0.5) * 7,
+        radius: 0.9 + Math.random() * 1.1,
       }));
       draw(0);
     };

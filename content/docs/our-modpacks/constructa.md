@@ -1,8 +1,8 @@
 ---
 title: Constructa
-description: MoonPlay Team's building-focused Minecraft modpack.
+description: A modpack for building, decoration and performance.
 ---
 
-Constructa is a Minecraft modpack for builders. Its project guide highlights decorative blocks, building tools, quality-of-life additions and performance optimizations.
+We made Constructa for building, with decorative blocks, building tools, quality-of-life additions and performance improvements.
 
-The guide lists Minecraft **1.21.1** with **NeoForge**. For current files and requirements, use the [official CurseForge listing](https://www.curseforge.com/minecraft/modpacks/constructa).
+Get Constructa from [CurseForge](https://www.curseforge.com/minecraft/modpacks/constructa).

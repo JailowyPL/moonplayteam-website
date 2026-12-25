@@ -56,7 +56,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <div className="nav-links">
               <Link href="/projects/">Projects</Link>
               <Link href="/about/">About</Link>
-              <Link href="/docs/">Guides</Link>
+              <Link href="/docs/">Docs</Link>
               <Link href="/contact/">Contact</Link>
               <Link href="/create-with-us/">Create with us</Link>
               <Link href="/#community" className="nav-community">Community <span aria-hidden="true">↗</span></Link>
@@ -68,13 +68,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <div className="wrap footer-main">
             <div className="footer-brand">
               <Brand />
-              <p>Modpacks, mods and resource packs.</p>
             </div>
             <div className="footer-column">
               <span className="footer-label">Explore</span>
               <Link href="/projects/">Projects</Link>
               <Link href="/about/">About</Link>
-              <Link href="/docs/">Guides</Link>
+              <Link href="/docs/">Docs</Link>
               <Link href="/contact/">Contact</Link>
             </div>
             <div className="footer-column">

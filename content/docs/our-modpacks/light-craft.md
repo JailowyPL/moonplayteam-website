@@ -1,10 +1,8 @@
 ---
 title: Light Craft
-description: Performance-focused Minecraft modpack by MoonPlay Team.
+description: A performance-focused pack with visual and client features.
 ---
 
-Light Craft is MoonPlay Team's performance-focused modpack. Its official materials describe shader support, zoom, dynamic lighting, cape support and other OptiFine-style features.
+We built Light Craft as a performance-focused modpack with shader support, zoom, dynamic lighting, cape support and other OptiFine-style features.
 
-For detailed setup and troubleshooting, use the [dedicated Light Craft wiki](https://moonplay-team.gitbook.io/light-craft). The project is published on [CurseForge](https://www.curseforge.com/minecraft/modpacks/lightcraftproject) and [Modrinth](https://modrinth.com/modpack/lightcraft).
-
-Available Minecraft versions and loaders vary across files. Check the current platform listing before installing, and use the [project page](/projects/light-craft/) for a compatibility overview.
+For detailed setup and troubleshooting, visit the [Light Craft wiki](https://moonplay-team.gitbook.io/light-craft). Get the pack from [CurseForge](https://www.curseforge.com/minecraft/modpacks/lightcraftproject) or [Modrinth](https://modrinth.com/modpack/lightcraft).

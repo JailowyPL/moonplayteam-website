@@ -2,7 +2,7 @@
 title: "Client features"
 ---
 
-The LC Client guide lists the following features. The contents of a release can change, so check the [current CurseForge listing](https://www.curseforge.com/minecraft/modpacks/lightcraftclient) for the features included in its latest file.
+We include the following features in LC Client. Check the [CurseForge listing](https://www.curseforge.com/minecraft/modpacks/lightcraftclient) for current files.
 
 ## Gameplay and quality of life
 
@@ -12,4 +12,4 @@ The LC Client guide lists the following features. The contents of a release can 
 
 ## Cosmetics
 
-The guide describes capes and emotes as cosmetics. Its [cape guide](/docs/lc-client/free-cape/) explains the MinecraftCapes option and its visibility limitation.
+We include capes and emotes as cosmetics. See [Get a free cape](/docs/lc-client/free-cape/) for the MinecraftCapes option and its visibility limitation.

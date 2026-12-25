@@ -24,10 +24,9 @@ export default function Contact() {
         <section className="contact-grid" aria-label="Community and official profiles">
           <Reveal className="contact-card contact-card-primary">
             <p className="eyebrow">Join the community</p>
-            <h2>Get help and find players.</h2>
+            <h2>Get help and find people to play with.</h2>
             <p>
-              Ask about any MoonPlay Team project or meet players looking for a
-              multiplayer world.
+              Ask about any MoonPlay Team project or meet players looking for others to play with .
             </p>
             <a href={discordUrl} target="_blank" rel="noreferrer" className="button button-primary">
               Join the Discord <ArrowUpRight size={16} aria-hidden="true" />
@@ -35,7 +34,7 @@ export default function Contact() {
           </Reveal>
           <Reveal className="contact-card" delay={0.08}>
             <p className="eyebrow">Official pages</p>
-            <h2>Browse project releases and guides.</h2>
+            <h2>Browse projects and docs.</h2>
             <div className="official-links">
               <a href={docsHome} target="_blank" rel="noreferrer">
                 MoonPlay Team documentation<ArrowUpRight size={15} aria-hidden="true" />
